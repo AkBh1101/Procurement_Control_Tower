@@ -1,5 +1,5 @@
 # Procurement Control Tower
-### An AI Supply Chain / Procurement Optimizer — hackathon build
+### An AI Supply Chain / Procurement Optimizer
 
 Predicts demand, shortages, delayed suppliers, and price anomalies across a
 synthetic dataset of **10,000 components · 500 suppliers · 50,000 purchase
