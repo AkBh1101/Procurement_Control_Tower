@@ -11,10 +11,6 @@ lead would:
 > delivery deadline for PCB Relay 918. Switching 40% of the order to
 > Ironclad Enterprises reduces projected shortage risk by 39% at an
 > estimated additional cost of ₹639.
-
-That sentence isn't scripted — it's generated live from the reallocation
-optimizer in `backend/ml_engine.py`.
-
 ---
 
 ## Stack
